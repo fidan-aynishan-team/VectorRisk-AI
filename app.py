@@ -6,6 +6,7 @@ from pathlib import Path
 import io
 import unicodedata
 import zipfile
+
 st.set_page_config(page_title='VectorRisk AI',page_icon='🛰️',layout='wide')
 st.markdown('''<style>
 .stApp {background:#f0f5f7;color:#142d3b;} [data-testid="stSidebar"] {background:#e0ebef;} [data-testid="stSidebar"] * {color:#142d3b !important;} .stApp h1,.stApp h2,.stApp h3,.stApp p,.stApp label,[data-testid="stMetricValue"],[data-testid="stMetricLabel"] {color:#142d3b !important;} .hero {background:#123b50;color:#fff;padding:28px;border-radius:16px;border-left:8px solid #37b9a5;} .hero h1,.hero p {color:#fff !important;} [data-baseweb="select"] {color:#142d3b;} </style>''',unsafe_allow_html=True)
